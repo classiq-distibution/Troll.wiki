@@ -4,5 +4,8 @@ Paquet contenant des programmes dont un programme de lancement d'interface graph
 
 Liste des paquets : 
 * ig/troll-error.hta
-* ig/troll-update.hta
 * ig/src/*
+* ig/src/background.jpg
+* ig/src/background.css
+* ig/src/appbar.css
+* icon.ico
